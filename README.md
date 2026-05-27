@@ -17,12 +17,12 @@ L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramè
 ### ComPort.cs:
 #### Classes:
     //----------------------------------------------------------------------------------//
-	  //Nom de la class	: PortConfig 
-	  //Entrée				  : 
-	  //Sortie				  : 
-	  //Description			: Classe utilisé pour ramener les information inscrite dans la fenetre pour configurer le Port Com
-	  //Remarque				: 
-	  //----------------------------------------------------------------------------------//
+	//Nom de la class	: PortConfig 
+	//Entrée				  : 
+	//Sortie				  : 
+	//Description			: Classe utilisé pour ramener les information inscrite dans la fenetre pour configurer le Port Com
+	//Remarque				: 
+	//----------------------------------------------------------------------------------//
 
     //----------------------------------------------------------------------------------//
     //Nom de la class		: ComPorts 
@@ -39,3 +39,65 @@ L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramè
         //-- paramètre sortie : Public bool
         //-- description : Se connect au port com voulue grace aux info de la class PortConfig
         //----------------------------------------------------------------------------------//
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : Disconnect  
+		//-- paramètre entrée : 
+		//-- paramètre sortie : Public void
+		//-- description : Se deconnect au port com voulue
+		//----------------------------------------------------------------------------------//
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : Send  
+		//-- paramètre entrée : string message
+		//-- paramètre sortie : Public bool
+		//-- description : envoi le charactère voulu
+		//----------------------------------------------------------------------------------//
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : SendBytes  
+		//-- paramètre entrée : byte[] data
+		//-- paramètre sortie : Public bool
+		//-- description : envoi toute les data contenu dans le tableau
+		//----------------------------------------------------------------------------------// 
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : OnDataReceived  
+		//-- paramètre entrée : object sender, SerialDataReceivedEventArgs e
+		//-- paramètre sortie : Private void
+		//-- description : recoi toute les datas
+		//----------------------------------------------------------------------------------//
+
+
+### V4050Reader.cs:
+#### Classes:
+ 	//----------------------------------------------------------------------------------//
+	//Nom de la class	: V4050Reader 
+ 	//Description		: Class public pour le type de lecture V4050			: 
+ 	//----------------------------------------------------------------------------------//
+
+##### Fonctions de la class V4050Reader:
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : ReadDataAsync  
+		//-- paramètre entrée : int startAddress, int endAddress
+		//-- paramètre sortie : public async Task<byte[]>
+		//-- description : Lit une plage de blocs de données du tag V4050
+		//----------------------------------------------------------------------------------// 
+
+		//----------------------------------------------------------------------------------//
+		//-- nom fct : WriteDataAsync  
+		//-- paramètre entrée : int startAddress, int endAddress, byte[] data
+		//-- paramètre sortie : public async Task<bool>
+		//-- description : Écrit des données dans une plage de blocs spécifiée sur le tag V4050.
+		//----------------------------------------------------------------------------------// 
+
+
+
+
+
+
+
+
+
+
