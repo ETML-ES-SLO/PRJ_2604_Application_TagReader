@@ -11,3 +11,31 @@ L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramè
 
 ## Concept scenario
 <img width="1151" height="718" alt="Diagramme sans nom drawio (2)" src="https://github.com/user-attachments/assets/3c5f4149-3822-4fe8-9348-e88e004798eb" />
+
+
+## Explication du code:
+### ComPort.cs:
+#### Classes:
+    //----------------------------------------------------------------------------------//
+	  //Nom de la class	: PortConfig 
+	  //Entrée				  : 
+	  //Sortie				  : 
+	  //Description			: Classe utilisé pour ramener les information inscrite dans la fenetre pour configurer le Port Com
+	  //Remarque				: 
+	  //----------------------------------------------------------------------------------//
+
+    //----------------------------------------------------------------------------------//
+    //Nom de la class		: ComPorts 
+    //Entrée				: 
+    //Sortie				: 
+    //Description			: Gestionnaire de communication série.
+    //Remarque				: 
+    //----------------------------------------------------------------------------------//
+    
+##### Fonctions de la class ComPorts:
+        //----------------------------------------------------------------------------------//
+        //-- nom fct : Connect  
+        //-- paramètre entrée : Class PortConfig - Configue
+        //-- paramètre sortie : Public bool
+        //-- description : Se connect au port com voulue grace aux info de la class PortConfig
+        //----------------------------------------------------------------------------------//
