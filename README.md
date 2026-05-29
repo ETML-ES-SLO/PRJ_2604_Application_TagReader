@@ -79,22 +79,39 @@ L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramè
 ##### Fonctions de la class V4050Reader:
 
 		//----------------------------------------------------------------------------------//
-		//-- nom fct : ReadDataAsync  
+		//-- nom fct : ReadData  
 		//-- paramètre entrée : int startAddress, int endAddress
 		//-- paramètre sortie : public async Task<byte[]>
 		//-- description : Lit une plage de blocs de données du tag V4050
 		//----------------------------------------------------------------------------------// 
 
 		//----------------------------------------------------------------------------------//
-		//-- nom fct : WriteDataAsync  
+		//-- nom fct : WriteData  
 		//-- paramètre entrée : int startAddress, int endAddress, byte[] data
 		//-- paramètre sortie : public async Task<bool>
 		//-- description : Écrit des données dans une plage de blocs spécifiée sur le tag V4050.
 		//----------------------------------------------------------------------------------// 
+		
+		//----------------------------------------------------------------------------------//
+        //-- nom Methode : WaitForResponse 
+        //-- paramètre entrée : int startAddress, int endAddress, byte[] data
+        //-- paramètre sortie : public async Task<bool>
+        //-- description : Écrit des données dans une plage de blocs spécifiée sur le tag V4050.
+        //----------------------------------------------------------------------------------// 
 
-
-
-
+		//----------------------------------------------------------------------------------//
+        //-- nom Methode : CalculateChecksum 
+        //-- paramètre entrée : byte[] buffer, int length
+        //-- paramètre sortie : private byte 
+        //-- description : Calcul le checksum
+        //----------------------------------------------------------------------------------// 
+		
+		//----------------------------------------------------------------------------------//
+        //-- nom Methode : ConvertHexStringToByteArray 
+        //-- paramètre entrée : string hex
+        //-- paramètre sortie : public byte 
+        //-- description : convertis les valeus hexa en bytes
+        //----------------------------------------------------------------------------------// 
 
 
 
