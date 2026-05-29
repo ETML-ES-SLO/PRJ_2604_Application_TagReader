@@ -7,7 +7,7 @@ Pour en extraire les spécifications fonctionnelles et de protocoles et les impl
 ## Version de Visual Studio
 L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramètres :
 <img width="1086" height="717" alt="image" src="https://github.com/user-attachments/assets/5955ecdf-9b83-44c1-9cf1-77b81f82e781" />
-
+Ajout de paquet NuGet : RealTaiizor pour l'affichage
 
 ## Concept scenario
 <img width="1151" height="718" alt="Diagramme sans nom drawio (2)" src="https://github.com/user-attachments/assets/3c5f4149-3822-4fe8-9348-e88e004798eb" />
