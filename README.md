@@ -241,3 +241,32 @@ L'écriture de ce projet va être faite sur Visual Studio 2022, avec ces paramè
         //-- paramètre sortie : void
         //-- description : Lorsque le combo box se deploy lis tout les ports com disponible
         //----------------------------------------------------------------------------------//
+
+## État d'avancement du développement :
+
+Le code n'est pas fonctionnel dans sa totalité. Voici le détail des éléments opérationnels et des points bloquants :
+
+ * Interface et Port COM (Fonctionnels) :
+
+	- L'ouverture/fermeture de la page ainsi que la connexion/déconnexion au port COM fonctionnent correctement.
+	- L’affichage de la page du port COM est complet.
+	- L’affichage pour le V4050 est entièrement finalisé.
+	- Le Menu Strip est implémenté : les boutons pour le type de tag sont fonctionnels (par exemple, un clic sur V4050 masque le GroupBox du H4100, affiche celui du V4050 et réinitialise la Grid). Il ne reste qu'à coder 	  l'action Exit (fermeture de l'application).
+
+* Interface (En cours / À implémenter) :
+
+	- Le GroupBox pour le H4100 a été mis en place graphiquement, il ne reste plus qu'à le coder.
+	- La TextBox indiquant les commandes ou l'état de la connexion au port COM a été créée, mais elle n'est pas encore implémentée (en attente de la résolution des fonctions de lecture/écriture).
+
+* Lecture (Non fonctionnelle) :
+
+	- Le code pour les lectures Single et Auto a été écrit mais ne fonctionne pas (rien n'est reçu).
+	- Pistes de résolution : Le problème provient très probablement de la fonction ReadData dans V4050Reader.cs. De plus, dans la méthode WaitForResponse, currentBytes.Length reste toujours à null. Le problème pourrait 		  donc également venir de la méthode ConvertHexStringToByteArray (à vérifier).
+
+* Écriture (Non fonctionnelle) :
+
+	- Le code pour le Write a été écrit mais n'a pas pu être testé en profondeur.
+	- Erreurs constatées :
+		- Tentative d'écriture en hexadécimal (ex: 1C) Message d'erreur : "Le format de la chaîne d'entrée est incorrect".
+		- Saisie de valeurs numériques de 3 à 18 Message d'erreur : "Les caractères supplémentaires ne pouvant pas être analysés sont à la fin de la chaîne".
+			
