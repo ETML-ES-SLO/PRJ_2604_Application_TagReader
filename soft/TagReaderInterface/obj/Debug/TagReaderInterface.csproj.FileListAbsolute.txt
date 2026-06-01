@@ -1,0 +1,43 @@
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.AssemblyReference.cache
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.SuggestedBindingRedirects.cache
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.ComPorts_Window.resources
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.Form1.resources
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.Properties.Resources.resources
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.GenerateResource.cache
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.CoreCompileInputs.cache
+C:\DSY\POBJ\Projet\TagReaderInterface\bin\Debug\TagReaderInterface.exe.config
+C:\DSY\POBJ\Projet\TagReaderInterface\bin\Debug\TagReaderInterface.exe
+C:\DSY\POBJ\Projet\TagReaderInterface\bin\Debug\TagReaderInterface.pdb
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.exe
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.pdb
+C:\DSY\POBJ\Projet\TagReaderInterface\bin\Debug\ReaLTaiizor.dll
+C:\DSY\POBJ\Projet\TagReaderInterface\bin\Debug\ReaLTaiizor.xml
+C:\DSY\POBJ\Projet\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.CopyComplete
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.AssemblyReference.cache
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.ComPorts_Window.resources
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.Form1.resources
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.Properties.Resources.resources
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.GenerateResource.cache
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.CoreCompileInputs.cache
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.exe
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.pdb
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.exe.config
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.exe
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.pdb
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\ReaLTaiizor.dll
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\ReaLTaiizor.xml
+C:\Users\savar\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReade.1FAF43FD.Up2Date
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.exe.config
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.exe
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\TagReaderInterface.pdb
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\ReaLTaiizor.dll
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\bin\Debug\ReaLTaiizor.xml
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.AssemblyReference.cache
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.ComPorts_Window.resources
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.Form1.resources
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.Properties.Resources.resources
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.GenerateResource.cache
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.CoreCompileInputs.cache
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.csproj.CopyComplete
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.exe
+C:\Users\diesavary\OneDrive - Education Vaud\ETML_ES\TagReaderInterface\obj\Debug\TagReaderInterface.pdb
